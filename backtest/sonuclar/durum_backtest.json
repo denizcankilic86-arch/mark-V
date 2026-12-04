@@ -1,0 +1,34 @@
+{
+  "guncelleme_zamani": "2026-09-19 17:13:36",
+  "sanal_bakiye": 335.98,
+  "toplam_tp": 359,
+  "toplam_sl": 566,
+  "toplam_be": 619,
+  "toplam_odenen_komisyon": 302.9197,
+  "acik_pozisyonlar": {
+    "btcusdt": {
+      "yon": "SHORT",
+      "giris_fiyati": 81147.415995,
+      "sl": 81796.595323,
+      "tp1": 80822.826331,
+      "tp2": 80530.695633,
+      "kademeli_tp_durumu": 0,
+      "silah": "RSI",
+      "notional": 134.08,
+      "ilk_risk": 1.0726,
+      "realized_pnl_so_far": 0.0
+    },
+    "ethusdt": {
+      "yon": "LONG",
+      "giris_fiyati": 2641.54011,
+      "sl": 2620.407789,
+      "tp1": 2652.10627,
+      "tp2": 2661.615815,
+      "kademeli_tp_durumu": 0,
+      "silah": "BOLLINGER",
+      "notional": 134.88,
+      "ilk_risk": 1.079,
+      "realized_pnl_so_far": 0.0
+    }
+  }
+}

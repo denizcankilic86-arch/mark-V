@@ -1,0 +1,59 @@
+======================================================================
+BACKTEST SONUÇ RAPORU
+======================================================================
+Başlangıç bakiyesi : 1000.00$
+Bitiş bakiyesi     : 335.98$  (-66.40%)
+Toplam işlem       : 1544 (tp=359, sl=566, be=619)
+Ödenen komisyon    : 302.92$
+
+Toplam sinyal elemeleri (koşunun tamamı, sıfırlanmadan birikmiş):
+  KONFLUENS   : 47305
+  HACIM       : 6631
+  YAPI        : 1347
+  MARUZIYET   : 871
+
+Silah bazlı eleme kırılımı (hangi silah, hangi katmanda kaç kez elendi):
+           MARUZIYET  HACIM  KONFLUENS  YAPI  TOPLAM
+MACD              22    270      45229  1347   46868
+STOCH_RSI        256   2837       2076     0    5169
+RSI              424   2762          0     0    3186
+BOLLINGER        169    762          0     0     931
+
+Kazanma oranı (TP)     : %23.3
+Ortalama R-katsayısı   : -0.121
+Profit factor          : 0.33  (kazanç toplamı / |zarar toplamı|)
+Ortalama pozisyon süresi: 161.7 dakika (medyan: 89.0, en kısa: 1.0, en uzun: 3287.0)
+Ortalama TP2 mesafesi   : %0.80 (medyan: %0.76)
+TP2 destek/direnç ile sınırlanmış işlem: 1534/1544
+
+--- Parite bazlı kırılım ---
+          islem  toplam_pnl  ort_r
+parite                            
+avaxusdt    153     -60.219  0.009
+linkusdt    135     -78.746 -0.081
+bnbusdt     136     -82.674 -0.138
+solusdt     175     -82.679 -0.057
+xrpusdt     160     -89.539 -0.114
+ethusdt     171     -92.972 -0.101
+btcusdt     123     -93.146 -0.225
+dogeusdt    165     -94.559 -0.143
+adausdt     158    -103.371 -0.201
+dotusdt     168    -111.455 -0.183
+
+--- Silah bazlı kırılım ---
+           islem  toplam_pnl  ort_r
+silah                              
+MACD          49      -8.308  0.054
+BOLLINGER    367    -251.522 -0.162
+STOCH_RSI    429    -271.127 -0.167
+RSI          699    -358.403 -0.084
+
+Detaylı işlem listesi: C:\Users\deniz\PycharmProjects\binance_bot_v3\backtest\sonuclar\islem_gecmisi_backtest.csv
+======================================================================
+
+[HATIRLATMA] Bu backtest'in bilinen sınırlamaları:
+  - Emir defteri (order book) katmanı atlandı - geçmiş derinlik verisi yok.
+  - BTC dominans / piyasa rejimi filtresi devre dışı (nötr) - geçmiş veri yok.
+  - Kaymalar (slippage) ve komisyon simüle ediliyor ama gerçek borsa mikroyapısı
+    (kısmi dolum, likidite) modellenmiyor.
+======================================================================

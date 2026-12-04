@@ -1,0 +1,19 @@
+# Secrets - never commit
+secure_keys.py
+config/secure_keys.py
+*.env
+.env
+
+# Big downloaded market data (re-create with backtest/veri_indirici.py)
+veri_cache/
+**/veri_cache/
+
+# IDE / Python
+.idea/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local run logs (optional - remove these lines if you want to publish sample logs)
+logs/
